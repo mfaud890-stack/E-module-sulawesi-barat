@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Module: Procedure Text — West Sulawesi Traditions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #C8962A;
+  --gold-light: #F0C96A;
+  --gold-pale: #FDF6E3;
+  --earth: #7C4B2A;
+  --earth-dark: #3E2010;
+  --forest: #2D5A3D;
+  --forest-light: #4A8C63;
+  --cream: #FAF6EE;
+  --dark: #1A1208;
+  --ink: #2C1F0E;
+  --muted: #8B7355;
+  --white: #FFFFFF;
+  --border: rgba(200,150,42,0.2);
+  --shadow: 0 4px 32px rgba(60,30,5,0.12);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(250,246,238,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem; font-weight: 700;
+  color: var(--earth-dark);
+  letter-spacing: -0.02em;
+}
+.nav-logo span { color: var(--gold); }
+.nav-links {
+  display: flex; gap: 0.25rem; list-style: none;
+}
+.nav-links a {
+  text-decoration: none; font-size: 0.78rem; font-weight: 500;
+  color: var(--muted); padding: 0.4rem 0.75rem;
+  border-radius: 100px;
+  transition: all 0.2s;
+  letter-spacing: 0.02em; text-transform: uppercase;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: var(--earth-dark);
+  background: rgba(200,150,42,0.12);
+}
+.nav-badge {
+  background: var(--gold);
+  color: var(--white);
+  font-size: 0.7rem; font-weight: 600;
+  padding: 0.25rem 0.7rem; border-radius: 100px;
+  letter-spacing: 0.05em; text-transform: uppercase;
+}
+
+/* ── SECTIONS ── */
+section { min-height: 100vh; padding: 80px 0 60px; }
+.container { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
+
+/* ── HERO / COVER ── */
+#cover {
+  background: var(--earth-dark);
+  min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center;
+  position: relative; overflow: hidden;
+}
+.cover-pattern {
+  position: absolute; inset: 0; opacity: 0.06;
+  background-image:
+    repeating-linear-gradient(45deg, var(--gold-light) 0, var(--gold-light) 1px, transparent 0, transparent 50%),
+    repeating-linear-gradient(-45deg, var(--gold-light) 0, var(--gold-light) 1px, transparent 0, transparent 50%);
+  background-size: 30px 30px;
+}
+.cover-accent {
+  position: absolute; top: -10%; right: -5%;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(200,150,42,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.cover-accent2 {
+  position: absolute; bottom: -15%; left: -10%;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(45,90,61,0.2) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.cover-content {
+  position: relative; z-index: 2;
+  max-width: 900px; margin: 0 auto; padding: 0 2rem;
+}
+.cover-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(200,150,42,0.15);
+  border: 1px solid rgba(200,150,42,0.3);
+  color: var(--gold-light);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; padding: 0.4rem 1rem; border-radius: 100px;
+  margin-bottom: 2rem;
+  animation: fadeUp 0.6s ease both;
+}
+.cover-badge::before {
+  content: ''; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--gold-light); animation: pulse 2s ease infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.5)} }
+@keyframes fadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+.cover-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 900; line-height: 1.1;
+  color: var(--white); margin-bottom: 0.5rem;
+  animation: fadeUp 0.6s 0.1s ease both;
+}
+.cover-title em {
+  font-style: italic; color: var(--gold-light);
+}
+.cover-subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  color: rgba(255,255,255,0.6);
+  font-weight: 300; margin-bottom: 2rem;
+  animation: fadeUp 0.6s 0.2s ease both;
+}
+.cover-divider {
+  width: 60px; height: 3px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin-bottom: 2rem;
+  animation: fadeUp 0.6s 0.25s ease both;
+}
+.cover-meta {
+  display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 3rem;
+  animation: fadeUp 0.6s 0.3s ease both;
+}
+.cover-meta-item {
+  display: flex; flex-direction: column; gap: 0.2rem;
+}
+.cover-meta-label {
+  font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.4); font-weight: 600;
+}
+.cover-meta-value {
+  font-size: 0.9rem; color: rgba(255,255,255,0.85); font-weight: 500;
+}
+.cover-cta {
+  display: inline-flex; align-items: center; gap: 0.75rem;
+  background: var(--gold);
+  color: var(--earth-dark);
+  font-weight: 600; font-size: 0.9rem;
+  padding: 0.85rem 2rem; border-radius: 100px;
+  text-decoration: none;
+  transition: all 0.3s; letter-spacing: 0.02em;
+  animation: fadeUp 0.6s 0.4s ease both;
+  box-shadow: 0 4px 20px rgba(200,150,42,0.4);
+}
+.cover-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(200,150,42,0.5);
+}
+.cover-cta-arrow { font-size: 1.1rem; transition: transform 0.3s; }
+.cover-cta:hover .cover-cta-arrow { transform: translateX(4px); }
+.cover-scroll {
+  position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+  color: rgba(255,255,255,0.3); font-size: 0.7rem; letter-spacing: 0.15em;
+  text-transform: uppercase; text-align: center;
+  animation: bob 2s ease infinite;
+}
+.cover-scroll::after {
+  content: '↓'; display: block; font-size: 1.2rem; margin-top: 0.25rem;
+}
+@keyframes bob { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+
+/* ── SECTION HEADERS ── */
+.section-eyebrow {
+  font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase;
+  font-weight: 600; color: var(--gold);
+  display: flex; align-items: center; gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+.section-eyebrow::before {
+  content: ''; width: 24px; height: 2px; background: var(--gold);
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700; line-height: 1.25;
+  color: var(--earth-dark); margin-bottom: 1rem;
+}
+.section-lead {
+  font-size: 1.05rem; color: var(--muted); line-height: 1.8;
+  max-width: 680px;
+}
+
+/* ── TABLE OF CONTENTS ── */
+#toc { background: var(--white); }
+.toc-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem; margin-top: 2.5rem;
+}
+.toc-card {
+  border: 1px solid var(--border);
+  border-radius: 12px; padding: 1.25rem 1.5rem;
+  text-decoration: none; color: inherit;
+  display: flex; align-items: flex-start; gap: 1rem;
+  transition: all 0.25s;
+  background: var(--cream);
+  position: relative; overflow: hidden;
+}
+.toc-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px; background: var(--gold);
+  transform: scaleY(0); transform-origin: bottom;
+  transition: transform 0.25s;
+}
+.toc-card:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: var(--shadow); }
+.toc-card:hover::before { transform: scaleY(1); }
+.toc-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem; color: var(--gold);
+  background: rgba(200,150,42,0.1);
+  width: 28px; height: 28px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; font-weight: 500;
+}
+.toc-text { flex: 1; }
+.toc-card-title { font-weight: 600; font-size: 0.9rem; color: var(--earth-dark); }
+.toc-card-desc { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+
+/* ── OBJECTIVES ── */
+#objectives { background: var(--cream); }
+.obj-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem; margin-top: 2.5rem;
+}
+.obj-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px; padding: 1.5rem;
+}
+.obj-icon {
+  font-size: 1.8rem; margin-bottom: 0.75rem;
+}
+.obj-skill {
+  font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--forest); font-weight: 600; margin-bottom: 0.25rem;
+}
+.obj-text { font-size: 0.9rem; color: var(--ink); font-weight: 400; line-height: 1.6; }
+.obj-card.vocab { border-top: 3px solid #E67E22; }
+.obj-card.grammar { border-top: 3px solid #2980B9; }
+.obj-card.speaking { border-top: 3px solid var(--forest); }
+.obj-card.culture { border-top: 3px solid var(--gold); }
+
+/* ── MATERIAL ── */
+#material { background: var(--white); }
+.material-intro {
+  background: var(--earth-dark);
+  border-radius: 16px; padding: 2rem 2.5rem;
+  margin-bottom: 2.5rem; position: relative; overflow: hidden;
+}
+.material-intro::before {
+  content: '"'; position: absolute; top: -1rem; right: 2rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 8rem; color: rgba(200,150,42,0.12); line-height: 1;
+}
+.material-intro h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold-light); font-size: 1.3rem; margin-bottom: 0.75rem;
+}
+.material-intro p { color: rgba(255,255,255,0.75); font-size: 0.95rem; line-height: 1.8; }
+
+.info-box {
+  background: var(--gold-pale);
+  border: 1px solid rgba(200,150,42,0.3);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px; padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.info-box-label {
+  font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+  font-weight: 600; color: var(--earth); margin-bottom: 0.4rem;
+}
+.info-box p { font-size: 0.9rem; color: var(--ink); }
+
+.text-type-cards {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem; margin: 2rem 0;
+}
+.text-type-card {
+  border: 1px solid var(--border);
+  border-radius: 12px; padding: 1.25rem;
+  background: var(--cream);
+}
+.text-type-card h4 {
+  font-size: 0.85rem; font-weight: 600; color: var(--earth-dark);
+  margin-bottom: 0.4rem;
+}
+.text-type-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+.text-type-card .tag {
+  display: inline-block; font-size: 0.65rem; letter-spacing: 0.08em;
+  text-transform: uppercase; padding: 0.2rem 0.5rem; border-radius: 4px;
+  margin-bottom: 0.5rem; font-weight: 600;
+}
+.tag-structure { background: rgba(41,128,185,0.1); color: #2980B9; }
+.tag-language { background: rgba(39,174,96,0.1); color: #27AE60; }
+.tag-purpose { background: rgba(200,150,42,0.1); color: var(--earth); }
+
+/* ── PROCEDURE TEXT EXAMPLE ── */
+.proc-text-container {
+  border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden; margin: 2rem 0;
+}
+.proc-text-header {
+  background: var(--earth-dark); padding: 1.5rem 2rem;
+  display: flex; justify-content: space-between; align-items: flex-start;
+}
+.proc-text-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--white); font-size: 1.2rem;
+}
+.proc-text-subtitle { color: rgba(255,255,255,0.5); font-size: 0.8rem; margin-top: 0.2rem; }
+.proc-badge {
+  background: rgba(200,150,42,0.2);
+  border: 1px solid rgba(200,150,42,0.4);
+  color: var(--gold-light); font-size: 0.7rem; font-weight: 600;
+  padding: 0.3rem 0.7rem; border-radius: 6px; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.proc-body { background: var(--cream); padding: 2rem; }
+.proc-section { margin-bottom: 1.75rem; }
+.proc-section-label {
+  font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase;
+  font-weight: 700; color: var(--gold);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem; margin-bottom: 1rem;
+}
+.proc-section p { font-size: 0.92rem; line-height: 1.8; color: var(--ink); }
+.proc-materials {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;
+}
+.proc-material-tag {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.75rem; border-radius: 100px;
+  font-size: 0.8rem; color: var(--ink); font-weight: 500;
+}
+.proc-steps { list-style: none; }
+.proc-step {
+  display: flex; gap: 1rem; margin-bottom: 1rem;
+  padding: 0.75rem; border-radius: 10px;
+  background: var(--white); border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+.proc-step:hover { border-color: var(--gold); }
+.proc-step-num {
+  width: 28px; height: 28px; flex-shrink: 0;
+  background: var(--gold); color: var(--white);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; font-weight: 700;
+}
+.proc-step-text { font-size: 0.88rem; line-height: 1.7; color: var(--ink); padding-top: 0.2rem; }
+.highlight-word {
+  background: rgba(200,150,42,0.15);
+  color: var(--earth); font-weight: 600;
+  padding: 0 0.2rem; border-radius: 3px;
+  cursor: pointer; border-bottom: 1px dashed var(--gold);
+}
+
+/* ── VOCABULARY ── */
+#vocabulary { background: var(--cream); }
+.vocab-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem; margin-top: 2rem;
+}
+.vocab-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 12px; padding: 1.25rem 1.5rem;
+  transition: all 0.25s; cursor: pointer;
+  position: relative; overflow: hidden;
+}
+.vocab-card::after {
+  content: attr(data-meaning);
+  position: absolute; inset: 0;
+  background: var(--earth-dark); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.9rem; padding: 1.5rem; line-height: 1.6;
+  opacity: 0; transition: opacity 0.3s; border-radius: 12px;
+  text-align: center;
+}
+.vocab-card:hover::after, .vocab-card.flipped::after { opacity: 1; }
+.vocab-word {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem; font-weight: 700; color: var(--earth-dark);
+  margin-bottom: 0.25rem;
+}
+.vocab-phonetic {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem; color: var(--muted); margin-bottom: 0.5rem;
+}
+.vocab-pos {
+  display: inline-block; font-size: 0.65rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 600; padding: 0.15rem 0.5rem;
+  border-radius: 4px; margin-bottom: 0.5rem;
+}
+.pos-noun { background: rgba(41,128,185,0.1); color: #2980B9; }
+.pos-verb { background: rgba(39,174,96,0.1); color: #27AE60; }
+.pos-adj { background: rgba(200,150,42,0.1); color: var(--earth); }
+.pos-adv { background: rgba(142,68,173,0.1); color: #8E44AD; }
+.vocab-example { font-size: 0.82rem; color: var(--muted); font-style: italic; line-height: 1.6; }
+.vocab-hint { font-size: 0.7rem; color: var(--muted); margin-top: 0.75rem; opacity: 0.7; }
+
+/* ── GRAMMAR ── */
+#grammar { background: var(--white); }
+.grammar-table {
+  width: 100%; border-collapse: separate; border-spacing: 0;
+  margin: 1.5rem 0; border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.grammar-table th {
+  background: var(--earth-dark); color: var(--white);
+  padding: 0.85rem 1rem; font-size: 0.78rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 600; text-align: left;
+}
+.grammar-table td {
+  padding: 0.85rem 1rem; font-size: 0.88rem; border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.grammar-table tr:last-child td { border-bottom: none; }
+.grammar-table tr:nth-child(even) td { background: var(--cream); }
+.grammar-table td code {
+  font-family: 'DM Mono', monospace;
+  background: rgba(200,150,42,0.1);
+  color: var(--earth); padding: 0.1rem 0.35rem; border-radius: 4px;
+  font-size: 0.82rem;
+}
+.grammar-formula {
+  background: var(--earth-dark); border-radius: 12px; padding: 1.5rem 2rem;
+  margin: 1.5rem 0;
+}
+.grammar-formula-label {
+  font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--gold-light); font-weight: 600; margin-bottom: 0.75rem;
+}
+.grammar-formula code {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  color: var(--white); font-size: 1rem; line-height: 2;
+}
+.grammar-formula code span { color: var(--gold-light); }
+
+/* ── EXERCISES ── */
+#exercises { background: var(--cream); }
+.exercise-tabs {
+  display: flex; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: wrap;
+}
+.ex-tab {
+  padding: 0.5rem 1.25rem; border-radius: 100px;
+  border: 1px solid var(--border);
+  background: transparent; cursor: pointer;
+  font-size: 0.82rem; font-weight: 500; color: var(--muted);
+  transition: all 0.2s; font-family: 'DM Sans', sans-serif;
+}
+.ex-tab.active, .ex-tab:hover {
+  background: var(--earth-dark); color: var(--white); border-color: var(--earth-dark);
+}
+.exercise-panel { display: none; }
+.exercise-panel.active { display: block; }
+.question-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem;
+}
+.q-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem; color: var(--gold); font-weight: 500; margin-bottom: 0.5rem;
+}
+.q-text { font-size: 0.92rem; color: var(--ink); margin-bottom: 1rem; line-height: 1.7; }
+.q-options { display: flex; flex-direction: column; gap: 0.5rem; }
+.q-option {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.65rem 1rem; border-radius: 8px;
+  border: 1px solid var(--border); cursor: pointer;
+  transition: all 0.2s; font-size: 0.88rem; color: var(--ink);
+  background: transparent;
+}
+.q-option:hover { border-color: var(--gold); background: rgba(200,150,42,0.05); }
+.q-option.correct { background: rgba(39,174,96,0.08); border-color: #27AE60; color: #27AE60; font-weight: 500; }
+.q-option.wrong { background: rgba(231,76,60,0.08); border-color: #E74C3C; color: #E74C3C; }
+.q-option-letter {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--cream); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.72rem; font-weight: 600; flex-shrink: 0;
+  font-family: 'DM Mono', monospace;
+}
+.score-box {
+  background: var(--earth-dark); border-radius: 12px; padding: 1.5rem 2rem;
+  display: none; align-items: center; justify-content: space-between; flex-wrap: gap;
+  margin-top: 1.5rem;
+}
+.score-box.visible { display: flex; }
+.score-text { color: var(--white); }
+.score-text strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem; color: var(--gold-light); display: block;
+}
+.score-text span { font-size: 0.85rem; color: rgba(255,255,255,0.6); }
+.score-msg { font-size: 0.9rem; color: rgba(255,255,255,0.8); max-width: 300px; }
+.check-btn {
+  background: var(--gold); color: var(--earth-dark);
+  font-weight: 600; font-size: 0.88rem; padding: 0.75rem 1.5rem;
+  border-radius: 100px; border: none; cursor: pointer;
+  font-family: 'DM Sans', sans-serif; transition: all 0.2s;
+  margin-top: 1rem;
+}
+.check-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(200,150,42,0.4); }
+
+/* Fill blank */
+.blank-input {
+  background: transparent; border: none; border-bottom: 2px solid var(--gold);
+  font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--ink);
+  padding: 0.1rem 0.4rem; min-width: 120px; outline: none;
+  transition: border-color 0.2s;
+}
+.blank-input:focus { border-bottom-color: var(--earth); }
+.blank-input.correct { border-bottom-color: #27AE60; background: rgba(39,174,96,0.05); }
+.blank-input.wrong { border-bottom-color: #E74C3C; background: rgba(231,76,60,0.05); }
+.word-bank {
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+  padding: 1rem; background: var(--cream); border-radius: 8px; margin-bottom: 1.5rem;
+}
+.word-tag {
+  padding: 0.3rem 0.75rem; background: var(--white);
+  border: 1px solid var(--border); border-radius: 100px;
+  font-size: 0.82rem; font-weight: 500; color: var(--earth-dark);
+  font-family: 'DM Mono', monospace;
+}
+
+/* Speaking task */
+.speaking-task {
+  background: linear-gradient(135deg, var(--earth-dark) 0%, var(--forest) 100%);
+  border-radius: 16px; padding: 2rem;
+}
+.speaking-task h3 {
+  color: var(--white); font-family: 'Playfair Display', serif;
+  font-size: 1.2rem; margin-bottom: 0.75rem;
+}
+.speaking-task p { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.5rem; }
+.speaking-steps { list-style: none; }
+.speaking-step {
+  display: flex; gap: 0.75rem; margin-bottom: 0.75rem;
+  color: rgba(255,255,255,0.85); font-size: 0.88rem;
+}
+.speaking-step-num {
+  width: 22px; height: 22px; background: rgba(200,150,42,0.3);
+  border: 1px solid var(--gold); color: var(--gold-light);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; flex-shrink: 0;
+}
+.topic-card {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 0.5rem;
+}
+.topic-card-title { color: var(--gold-light); font-weight: 600; font-size: 0.88rem; margin-bottom: 0.25rem; }
+.topic-card-desc { color: rgba(255,255,255,0.65); font-size: 0.82rem; }
+
+/* ── SUMMARY ── */
+#summary { background: var(--white); }
+.summary-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem; margin-top: 2rem;
+}
+.summary-card {
+  border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem;
+  background: var(--cream);
+}
+.summary-card h4 {
+  font-weight: 600; font-size: 0.9rem; color: var(--earth-dark);
+  margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.5rem;
+}
+.summary-card ul {
+  list-style: none; display: flex; flex-direction: column; gap: 0.4rem;
+}
+.summary-card li {
+  font-size: 0.84rem; color: var(--ink); padding-left: 1rem; position: relative;
+}
+.summary-card li::before {
+  content: '▸'; position: absolute; left: 0; color: var(--gold); font-size: 0.7rem;
+}
+
+/* ── REFERENCES ── */
+#references { background: var(--cream); min-height: auto; padding: 60px 0; }
+.ref-list { list-style: none; margin-top: 1.5rem; }
+.ref-item {
+  font-size: 0.85rem; color: var(--ink); line-height: 1.8;
+  padding: 0.75rem 0; border-bottom: 1px solid var(--border);
+  padding-left: 2rem; text-indent: -2rem;
+}
+.ref-item:last-child { border-bottom: none; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--earth-dark); padding: 3rem 2rem;
+  text-align: center; color: rgba(255,255,255,0.4); font-size: 0.82rem;
+}
+footer strong { color: var(--gold-light); }
+
+/* ── MODAL / TOOLTIP ── */
+.vocab-tooltip {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 200; opacity: 0; pointer-events: none; transition: opacity 0.3s;
+}
+.vocab-tooltip.open { opacity: 1; pointer-events: all; }
+.tooltip-box {
+  background: var(--white); border-radius: 16px; padding: 2rem;
+  max-width: 400px; width: 90%; box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  transform: scale(0.9); transition: transform 0.3s;
+}
+.vocab-tooltip.open .tooltip-box { transform: scale(1); }
+.tooltip-word {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem; color: var(--earth-dark); font-weight: 700;
+}
+.tooltip-close {
+  float: right; background: none; border: none; cursor: pointer;
+  font-size: 1.2rem; color: var(--muted); padding: 0;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px) {
+  nav .nav-links { display: none; }
+  .cover-meta { gap: 1rem; }
+  .proc-text-header { flex-direction: column; gap: 0.75rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">West Sulawesi <span>Cultures</span></div>
+  <ul class="nav-links">
+    <li><a href="#cover">Home</a></li>
+    <li><a href="#toc">Contents</a></li>
+    <li><a href="#objectives">Objectives</a></li>
+    <li><a href="#material">Material</a></li>
+    <li><a href="#vocabulary">Vocabulary</a></li>
+    <li><a href="#grammar">Grammar</a></li>
+    <li><a href="#exercises">Exercises</a></li>
+    <li><a href="#summary">Summary</a></li>
+  </ul>
+  <span class="nav-badge">SMA Grade 10–12</span>
+</nav>
+
+<!-- COVER -->
+<section id="cover">
+  <div class="cover-pattern"></div>
+  <div class="cover-accent"></div>
+  <div class="cover-accent2"></div>
+  <div class="cover-content">
+    <div class="cover-badge">E-Module · Bahasa Inggris · Procedure Text</div>
+    <h1 class="cover-title">Voices of <em>West Sulawesi</em></h1>
+    <p class="cover-subtitle">Learning Procedure Text Through Traditional Ceremonies</p>
+    <div class="cover-divider"></div>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Subject</span>
+        <span class="cover-meta-value">Bahasa Inggris</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Class</span>
+        <span class="cover-meta-value">SMA Grade 10–12</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Text Type</span>
+        <span class="cover-meta-value">Procedure Text</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Skills Focus</span>
+        <span class="cover-meta-value">Speaking · Vocabulary · Grammar</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Theme</span>
+        <span class="cover-meta-value">Local Culture &amp; Tourism</span>
+      </div>
+    </div>
+    <a href="#toc" class="cover-cta">Start Learning <span class="cover-cta-arrow">→</span></a>
+  </div>
+  <div class="cover-scroll">Scroll</div>
+</section>
+
+<!-- TABLE OF CONTENTS -->
+<section id="toc">
+  <div class="container">
+    <div class="section-eyebrow">Navigation</div>
+    <h2 class="section-title">Table of Contents</h2>
+    <p class="section-lead">This e-module contains six learning sections designed to guide you from cultural background knowledge to communicative speaking practice.</p>
+    <div class="toc-grid">
+      <a href="#objectives" class="toc-card">
+        <div class="toc-num">01</div>
+        <div class="toc-text">
+          <div class="toc-card-title">Learning Objectives</div>
+          <div class="toc-card-desc">What you will learn and be able to do</div>
+        </div>
+      </a>
+      <a href="#material" class="toc-card">
+        <div class="toc-num">02</div>
+        <div class="toc-text">
+          <div class="toc-card-title">Material & Reading Text</div>
+          <div class="toc-card-desc">Procedure text structure + authentic examples</div>
+        </div>
+      </a>
+      <a href="#vocabulary" class="toc-card">
+        <div class="toc-num">03</div>
+        <div class="toc-text">
+          <div class="toc-card-title">Key Vocabulary</div>
+          <div class="toc-card-desc">Cultural &amp; procedural words with meanings</div>
+        </div>
+      </a>
+      <a href="#grammar" class="toc-card">
+        <div class="toc-num">04</div>
+        <div class="toc-text">
+          <div class="toc-card-title">Grammar Focus</div>
+          <div class="toc-card-desc">Imperative sentences &amp; sequence connectors</div>
+        </div>
+      </a>
+      <a href="#exercises" class="toc-card">
+        <div class="toc-num">05</div>
+        <div class="toc-text">
+          <div class="toc-card-title">Exercises</div>
+          <div class="toc-card-desc">Multiple choice, gap-fill &amp; speaking tasks</div>
+        </div>
+      </a>
+      <a href="#summary" class="toc-card">
+        <div class="toc-num">06</div>
+        <div class="toc-text">
+          <div class="toc-card-title">Summary & References</div>
+          <div class="toc-card-desc">Key points and academic sources</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section id="objectives">
+  <div class="container">
+    <div class="section-eyebrow">01 — Learning Objectives</div>
+    <h2 class="section-title">By the End of This Module, You Will Be Able To…</h2>
+    <p class="section-lead">These learning objectives align with the Kurikulum Merdeka competency framework for English at SMA level, focusing on three core language skills.</p>
+    <div class="obj-grid">
+      <div class="obj-card vocab">
+        <div class="obj-icon">📖</div>
+        <div class="obj-skill">Vocabulary</div>
+        <div class="obj-text">Use at least 15 key vocabulary items related to West Sulawesi traditional ceremonies in context.</div>
+      </div>
+      <div class="obj-card grammar">
+        <div class="obj-icon">📐</div>
+        <div class="obj-skill">Grammar</div>
+        <div class="obj-text">Form correct imperative sentences and use sequence connectors to write a procedure text.</div>
+      </div>
+      <div class="obj-card speaking">
+        <div class="obj-icon">🎙️</div>
+        <div class="obj-skill">Speaking</div>
+        <div class="obj-text">Explain the steps of a traditional ceremony orally in front of the class using appropriate language.</div>
+      </div>
+      <div class="obj-card culture">
+        <div class="obj-icon">🏛️</div>
+        <div class="obj-skill">Cultural Literacy</div>
+        <div class="obj-text">Identify and describe at least two traditional ceremonies of West Sulawesi (Sulawesi Barat) in English.</div>
+      </div>
+    </div>
+    <div class="info-box" style="margin-top:2rem">
+      <div class="info-box-label">💡 Teacher's Note — Media Choice</div>
+      <p>This e-module is designed as a <strong>digital teaching medium</strong> (Teaching Media course context). It integrates multimodal learning: written text, visual design, interactive exercises, and audio/speaking prompts — all accessible via laptop, tablet, or smartphone without additional software.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIAL -->
+<section id="material">
+  <div class="container">
+    <div class="section-eyebrow">02 — Material</div>
+    <h2 class="section-title">Understanding Procedure Text</h2>
+
+    <div class="material-intro">
+      <h3>What is a Procedure Text?</h3>
+      <p>A <strong>procedure text</strong> is a type of text that tells us <em>how to do something</em> or <em>how something is made</em> through a sequence of steps. In the context of West Sulawesi's rich cultural heritage, procedure texts are used to document and explain traditional ceremonies, rituals, and cultural practices — making them invaluable tools for cultural preservation and cross-cultural communication.</p>
+    </div>
+
+    <div class="text-type-cards">
+      <div class="text-type-card">
+        <span class="tag tag-purpose">Social Purpose</span>
+        <h4>Goal</h4>
+        <p>To describe how something is accomplished through a series of actions or steps.</p>
+      </div>
+      <div class="text-type-card">
+        <span class="tag tag-structure">Generic Structure</span>
+        <h4>3-Part Structure</h4>
+        <p><strong>Goal</strong> → What will be achieved<br><strong>Materials</strong> → What is needed<br><strong>Steps</strong> → How to do it</p>
+      </div>
+      <div class="text-type-card">
+        <span class="tag tag-language">Language Features</span>
+        <h4>Key Features</h4>
+        <p>Imperative verbs · Temporal connectors · Action verbs · Specific nouns · Adverbial phrases</p>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Playfair Display',serif; font-size:1.3rem; margin:2rem 0 1rem; color:var(--earth-dark)">Reading Text: Traditional Ceremonies of West Sulawesi</h3>
+    <p style="color:var(--muted); font-size:0.9rem; margin-bottom:1.5rem">Click on <span style="background:rgba(200,150,42,0.15);color:var(--earth);padding:0.1rem 0.4rem;border-radius:3px;font-weight:600;font-size:0.85rem">highlighted words</span> to see their meaning.</p>
+
+    <!-- TEXT 1: MAPPANRETASI -->
+    <div class="proc-text-container">
+      <div class="proc-text-header">
+        <div>
+          <div class="proc-text-title">How to Perform Mappanretasi Ceremony</div>
+          <div class="proc-text-subtitle">Mandar Tribe, West Sulawesi — Sea Offering Ritual</div>
+        </div>
+        <span class="proc-badge">Example Text 1</span>
+      </div>
+      <div class="proc-body">
+        <div class="proc-section">
+          <div class="proc-section-label">Goal</div>
+          <p><span class="highlight-word" onclick="showTooltip('Mappanretasi','A traditional sea-offering ceremony of the Mandar tribe, performed to express gratitude to the sea and ask for abundant fish harvest.')">Mappanretasi</span> is an annual traditional ceremony held by the <span class="highlight-word" onclick="showTooltip('Mandar tribe','The Mandar people are the predominant ethnic group in West Sulawesi, known for their seafaring tradition and distinctive culture.')">Mandar tribe</span> of West Sulawesi. The ceremony is performed to <span class="highlight-word" onclick="showTooltip('express gratitude','To show thankfulness or appreciation. Here, the community thanks the sea for its resources.')">express gratitude</span> to the sea and to pray for a <span class="highlight-word" onclick="showTooltip('bountiful harvest','A plentiful, rich result — in this case, a large catch of fish.')">bountiful harvest</span>. This guide explains how to perform the main <span class="highlight-word" onclick="showTooltip('ritual','A ceremony or series of actions performed according to a prescribed order, often with spiritual or cultural significance.')">ritual</span> steps of Mappanretasi.</p>
+        </div>
+        <div class="proc-section">
+          <div class="proc-section-label">Materials / Equipment Needed</div>
+          <div class="proc-materials">
+            <span class="proc-material-tag">Traditional fishing boat (perahu sandeq)</span>
+            <span class="proc-material-tag">Offerings (sesaji): flowers, rice, fruits</span>
+            <span class="proc-material-tag">Incense (dupa)</span>
+            <span class="proc-material-tag">Traditional cloth (lipa' sa'be)</span>
+            <span class="proc-material-tag">Musical instruments (kecapi, gendang)</span>
+            <span class="proc-material-tag">Ceremonial food (sokko patanrupa)</span>
+          </div>
+        </div>
+        <div class="proc-section">
+          <div class="proc-section-label">Steps</div>
+          <ol class="proc-steps">
+            <li class="proc-step">
+              <span class="proc-step-num">1</span>
+              <span class="proc-step-text"><strong>First,</strong> <span class="highlight-word" onclick="showTooltip('gather','To come together as a group in one place.')">gather</span> the fishing community at the beach early in the morning before sunrise. The community leader, known as the <em>pemangku adat</em>, must be present to lead the <span class="highlight-word" onclick="showTooltip('proceedings','The series of events or activities that happen at an official or formal occasion.')">proceedings</span>.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">2</span>
+              <span class="proc-step-text"><strong>Next,</strong> <span class="highlight-word" onclick="showTooltip('arrange','To put things in a particular order or position.')">arrange</span> all the offerings (<em>sesaji</em>) on a large flat basket. Place flowers in the centre, <span class="highlight-word" onclick="showTooltip('surround','To put things all around something.')">surround</span> them with fruits, and put the rice at the four corners representing four directions.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">3</span>
+              <span class="proc-step-text"><strong>After that,</strong> light the incense and allow its smoke to <span class="highlight-word" onclick="showTooltip('rise','To move upward.')">rise</span>. The <em>pemangku adat</em> then <span class="highlight-word" onclick="showTooltip('recite','To say something aloud from memory.')">recites</span> traditional prayers (<em>ma'baca-baca</em>) while facing the sea.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">4</span>
+              <span class="proc-step-text"><strong>Then,</strong> carefully <span class="highlight-word" onclick="showTooltip('load','To put things onto a vehicle or vessel.')">load</span> the offerings onto the <em>perahu sandeq</em> (traditional outrigger canoe). <span class="highlight-word" onclick="showTooltip('ensure','To make certain that something will happen.')">Ensure</span> the boat is <span class="highlight-word" onclick="showTooltip('decorated','Adorned with ornaments or artistic elements.')">decorated</span> with colourful fabrics.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">5</span>
+              <span class="proc-step-text"><strong>Subsequently,</strong> sail the boat out to sea with music playing. The fishermen play <em>kecapi</em> (lute) and <em>gendang</em> (drums) throughout the <span class="highlight-word" onclick="showTooltip('voyage','A journey, especially a long one, by sea.')">voyage</span>.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">6</span>
+              <span class="proc-step-text"><strong>Finally,</strong> once the boat reaches the designated spot in the sea, <span class="highlight-word" onclick="showTooltip('release','To allow something to go free.')">release</span> the offerings into the water while the leader says the final blessing. Return to shore and <span class="highlight-word" onclick="showTooltip('celebrate','To engage in festivities or enjoyable activities.')">celebrate</span> with communal feasting.</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEXT 2: SAYYANG PATTU'DU -->
+    <div class="proc-text-container" style="margin-top:1.5rem">
+      <div class="proc-text-header">
+        <div>
+          <div class="proc-text-title">How to Participate in Sayyang Pattu'du</div>
+          <div class="proc-text-subtitle">Horse-Dancing Ceremony — Mandar Cultural Celebration</div>
+        </div>
+        <span class="proc-badge">Example Text 2</span>
+      </div>
+      <div class="proc-body">
+        <div class="proc-section">
+          <div class="proc-section-label">Goal</div>
+          <p><span class="highlight-word" onclick="showTooltip('Sayyang Pattu\'du','Literally \"dancing horse\" — a traditional Mandar ceremony where young people who have completed reading the Quran are celebrated by riding a trained dancing horse through the village.')">Sayyang Pattu'du</span> is one of the most iconic cultural celebrations of the Mandar people. Young people who have completed reading the Qur'an are celebrated by riding a specially trained dancing horse through the village. The following steps explain how this ceremony is <span class="highlight-word" onclick="showTooltip('conducted','Organized and carried out.')">conducted</span>.</p>
+        </div>
+        <div class="proc-section">
+          <div class="proc-section-label">Materials / Equipment Needed</div>
+          <div class="proc-materials">
+            <span class="proc-material-tag">Trained dancing horse</span>
+            <span class="proc-material-tag">Traditional Mandar clothing (baju bodo)</span>
+            <span class="proc-material-tag">Flower crown (passapu bunga)</span>
+            <span class="proc-material-tag">Traditional music ensemble</span>
+            <span class="proc-material-tag">Offerings and snacks</span>
+          </div>
+        </div>
+        <div class="proc-section">
+          <div class="proc-section-label">Steps</div>
+          <ol class="proc-steps">
+            <li class="proc-step">
+              <span class="proc-step-num">1</span>
+              <span class="proc-step-text"><strong>To begin with,</strong> dress the child in complete traditional Mandar <span class="highlight-word" onclick="showTooltip('attire','Clothing, especially fine or formal clothes.')">attire</span>: a <em>baju bodo</em> (traditional blouse) and a flower crown called <em>passapu bunga</em>. The attire must reflect the family's cultural identity.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">2</span>
+              <span class="proc-step-text"><strong>Next,</strong> <span class="highlight-word" onclick="showTooltip('assemble','To bring together or gather a group.')">assemble</span> the traditional music ensemble at the starting point of the <span class="highlight-word" onclick="showTooltip('procession','A number of people moving forward in an orderly manner as part of a ceremony.')">procession</span>. Musicians must play <em>kacaping</em> continuously throughout the ceremony.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">3</span>
+              <span class="proc-step-text"><strong>Then,</strong> carefully help the child <span class="highlight-word" onclick="showTooltip('mount','To get up onto a horse or other animal.')">mount</span> the dancing horse. Ensure the horse handler (<em>pawang kuda</em>) stands close to <span class="highlight-word" onclick="showTooltip('maintain','To keep something in a particular state or condition.')">maintain</span> control throughout.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">4</span>
+              <span class="proc-step-text"><strong>After that,</strong> lead the <span class="highlight-word" onclick="showTooltip('procession','A group of people moving forward together in a formal or ceremonial way.')">procession</span> through the main road of the village. Community members <span class="highlight-word" onclick="showTooltip('line the streets','To stand along the sides of a road to watch something pass.')">line the streets</span>, singing traditional <em>kalinda'da'</em> poetry.</span>
+            </li>
+            <li class="proc-step">
+              <span class="proc-step-num">5</span>
+              <span class="proc-step-text"><strong>Finally,</strong> conclude the ceremony with a communal prayer and a feast (<em>makan bersama</em>). <span class="highlight-word" onclick="showTooltip('distribute','To hand out or share things among people.')">Distribute</span> traditional food to all guests as a symbol of gratitude and blessing.</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOCABULARY -->
+<section id="vocabulary">
+  <div class="container">
+    <div class="section-eyebrow">03 — Vocabulary</div>
+    <h2 class="section-title">Key Vocabulary</h2>
+    <p class="section-lead">Hover over each card to reveal the meaning in English and Indonesian. These words appear in the reading texts above.</p>
+    <div class="vocab-grid">
+      <div class="vocab-card" data-meaning="Ritual / Upacara adat: A series of actions performed according to traditional rules, often with spiritual meaning. 'The ceremony is an important ritual for the Mandar community.'">
+        <div class="vocab-word">ceremony</div>
+        <div class="vocab-phonetic">/ˈsɛr.ɪ.mə.ni/</div>
+        <span class="vocab-pos pos-noun">noun</span>
+        <div class="vocab-example">"The Mappanretasi ceremony is held every year."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Ekspresi syukur: To show thankfulness for something received. 'The community gathered to express gratitude to the sea.'">
+        <div class="vocab-word">gratitude</div>
+        <div class="vocab-phonetic">/ˈɡræt.ɪ.tʃuːd/</div>
+        <span class="vocab-pos pos-noun">noun</span>
+        <div class="vocab-example">"They showed gratitude for the abundant fish harvest."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Melantunkan / membacakan: To say words aloud from memory, especially a prayer or poem. 'The leader recites the traditional prayer facing the sea.'">
+        <div class="vocab-word">recite</div>
+        <div class="vocab-phonetic">/rɪˈsaɪt/</div>
+        <span class="vocab-pos pos-verb">verb</span>
+        <div class="vocab-example">"The pemangku adat recites the sacred prayer."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Iring-iringan / pawai: A formal or ceremonial line of people moving together. 'The procession moved through the village to the beat of drums.'">
+        <div class="vocab-word">procession</div>
+        <div class="vocab-phonetic">/prəˈsɛʃ.ən/</div>
+        <span class="vocab-pos pos-noun">noun</span>
+        <div class="vocab-example">"Everyone watched as the procession passed by."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Sesaji / persembahan: Something offered as part of a religious or cultural ceremony. 'The offerings were placed carefully on the boat.'">
+        <div class="vocab-word">offering</div>
+        <div class="vocab-phonetic">/ˈɒf.ər.ɪŋ/</div>
+        <span class="vocab-pos pos-noun">noun</span>
+        <div class="vocab-example">"Flowers and fruit were placed as offerings to the sea."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Melimpah / berlimpah: Existing in large quantities. 'They prayed for a bountiful harvest of fish this season.'">
+        <div class="vocab-word">bountiful</div>
+        <div class="vocab-phonetic">/ˈbaʊn.tɪ.fəl/</div>
+        <span class="vocab-pos pos-adj">adjective</span>
+        <div class="vocab-example">"The fishermen hoped for a bountiful season."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Pakaian adat / busana: Clothing, particularly special or formal clothes. 'Children wear traditional attire during the Sayyang Pattu'du.'">
+        <div class="vocab-word">attire</div>
+        <div class="vocab-phonetic">/əˈtaɪər/</div>
+        <span class="vocab-pos pos-noun">noun</span>
+        <div class="vocab-example">"She wore the traditional Mandar attire proudly."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Berkumpul / berhimpun: To come together as a group. 'Assemble all participants at the starting point before the ceremony begins.'">
+        <div class="vocab-word">assemble</div>
+        <div class="vocab-phonetic">/əˈsɛm.bəl/</div>
+        <span class="vocab-pos pos-verb">verb</span>
+        <div class="vocab-example">"Assemble the musicians near the village entrance."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Mempertahankan / menjaga: To keep something in a particular condition or state. 'The horse handler must maintain control throughout the procession.'">
+        <div class="vocab-word">maintain</div>
+        <div class="vocab-phonetic">/meɪnˈteɪn/</div>
+        <span class="vocab-pos pos-verb">verb</span>
+        <div class="vocab-example">"Maintain the order of the ceremony at all times."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Melestarian / warisan budaya: The things that are part of the history, traditions, and values of a society. 'These ceremonies are an important part of West Sulawesi's cultural heritage.'">
+        <div class="vocab-word">heritage</div>
+        <div class="vocab-phonetic">/ˈhɛr.ɪ.tɪdʒ/</div>
+        <span class="vocab-pos pos-noun">noun</span>
+        <div class="vocab-example">"Mappanretasi is a proud part of Mandar heritage."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Memimpin / mengantar: To guide or show the way. 'The pemangku adat leads the fishing community in prayer.'">
+        <div class="vocab-word">lead</div>
+        <div class="vocab-phonetic">/liːd/</div>
+        <span class="vocab-pos pos-verb">verb</span>
+        <div class="vocab-example">"The elder leads the group toward the sea."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+      <div class="vocab-card" data-meaning="Membagikan / mendistribusikan: To hand things out to different people. 'Distribute the traditional food to all guests after the ceremony.'">
+        <div class="vocab-word">distribute</div>
+        <div class="vocab-phonetic">/dɪˈstrɪb.juːt/</div>
+        <span class="vocab-pos pos-verb">verb</span>
+        <div class="vocab-example">"The committee will distribute food to the community."</div>
+        <div class="vocab-hint">↗ Hover to see meaning</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRAMMAR -->
+<section id="grammar">
+  <div class="container">
+    <div class="section-eyebrow">04 — Grammar Focus</div>
+    <h2 class="section-title">Imperative Sentences & Sequence Connectors</h2>
+    <p class="section-lead">Procedure texts use two key language features: <strong>imperative verbs</strong> to give instructions, and <strong>sequence connectors</strong> to organise steps logically.</p>
+
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.15rem;margin:2rem 0 1rem;color:var(--earth-dark)">A. Imperative Sentences</h3>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem">In procedure texts, we use the base form of a verb at the start of each step to give direct instructions.</p>
+
+    <div class="grammar-formula">
+      <div class="grammar-formula-label">Formula</div>
+      <code><span>Verb (base form)</span> + Object + (Adverbial phrase)</code>
+      <code style="opacity:0.6;font-size:0.85rem">Example: <span>Arrange</span> all the offerings on a large flat basket.</code>
+      <code style="opacity:0.6;font-size:0.85rem">Example: <span>Light</span> the incense carefully.</code>
+      <code style="opacity:0.6;font-size:0.85rem">Example: <span>Distribute</span> the food to all guests.</code>
+    </div>
+
+    <table class="grammar-table">
+      <thead>
+        <tr>
+          <th>Positive Imperative</th>
+          <th>Negative Imperative</th>
+          <th>Meaning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>Gather</code> the community at the beach.</td>
+          <td><code>Do not scatter</code> the offerings.</td>
+          <td>Kumpulkan / Jangan tersebar</td>
+        </tr>
+        <tr>
+          <td><code>Place</code> the flowers in the centre.</td>
+          <td><code>Never rush</code> through the ritual.</td>
+          <td>Letakkan / Jangan tergesa-gesa</td>
+        </tr>
+        <tr>
+          <td><code>Ensure</code> the boat is decorated.</td>
+          <td><code>Do not forget</code> the incense.</td>
+          <td>Pastikan / Jangan lupa</td>
+        </tr>
+        <tr>
+          <td><code>Recite</code> the traditional prayer.</td>
+          <td><code>Do not skip</code> any steps.</td>
+          <td>Lantunkan / Jangan lewati</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.15rem;margin:2.5rem 0 1rem;color:var(--earth-dark)">B. Sequence Connectors</h3>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem">These connectors show the order of steps clearly. Notice how the texts above use these words to sequence the ceremony steps.</p>
+
+    <table class="grammar-table">
+      <thead>
+        <tr>
+          <th>Connector</th>
+          <th>Position in Text</th>
+          <th>Example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>First, / To begin with,</strong></td>
+          <td>Opening step</td>
+          <td><em>"First, gather the community at the beach."</em></td>
+        </tr>
+        <tr>
+          <td><strong>Next, / Then,</strong></td>
+          <td>Middle steps</td>
+          <td><em>"Next, arrange the offerings on the basket."</em></td>
+        </tr>
+        <tr>
+          <td><strong>After that, / Subsequently,</strong></td>
+          <td>Later steps</td>
+          <td><em>"After that, light the incense."</em></td>
+        </tr>
+        <tr>
+          <td><strong>Finally, / In the end,</strong></td>
+          <td>Last step</td>
+          <td><em>"Finally, release the offerings into the sea."</em></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="info-box">
+      <div class="info-box-label">⚠️ Common Error to Avoid</div>
+      <p>Do NOT write: <em>"You should gather the community..."</em> or <em>"The people gather the community..."</em> in a procedure text. Use the direct imperative: <strong>"Gather the community..."</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- EXERCISES -->
+<section id="exercises">
+  <div class="container">
+    <div class="section-eyebrow">05 — Exercises</div>
+    <h2 class="section-title">Practice & Assessment</h2>
+    <p class="section-lead">Three types of exercises are provided: reading comprehension, language structure, and a communicative speaking task.</p>
+
+    <div class="exercise-tabs">
+      <button class="ex-tab active" onclick="switchTab('mc')">A — Multiple Choice</button>
+      <button class="ex-tab" onclick="switchTab('fill')">B — Gap Fill</button>
+      <button class="ex-tab" onclick="switchTab('speak')">C — Speaking Task</button>
+    </div>
+
+    <!-- MULTIPLE CHOICE -->
+    <div class="exercise-panel active" id="panel-mc">
+      <div class="question-card">
+        <div class="q-num">Question 1 of 5</div>
+        <div class="q-text">What is the main social purpose of a procedure text?</div>
+        <div class="q-options">
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-1')"><span class="q-option-letter">A</span> To entertain readers with a story</div>
+          <div class="q-option" onclick="selectOption(this,'correct','mc-1')"><span class="q-option-letter">B</span> To describe how something is done through sequential steps</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-1')"><span class="q-option-letter">C</span> To persuade readers to change their behavior</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-1')"><span class="q-option-letter">D</span> To report a factual event that happened in the past</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">Question 2 of 5</div>
+        <div class="q-text">In the Mappanretasi ceremony text, what is placed at the four corners of the offering basket?</div>
+        <div class="q-options">
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-2')"><span class="q-option-letter">A</span> Incense sticks</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-2')"><span class="q-option-letter">B</span> Flowers</div>
+          <div class="q-option" onclick="selectOption(this,'correct','mc-2')"><span class="q-option-letter">C</span> Rice</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-2')"><span class="q-option-letter">D</span> Fruits</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">Question 3 of 5</div>
+        <div class="q-text">Which sequence connector is most appropriate to introduce the LAST step of a ceremony?</div>
+        <div class="q-options">
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-3')"><span class="q-option-letter">A</span> First,</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-3')"><span class="q-option-letter">B</span> Then,</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-3')"><span class="q-option-letter">C</span> After that,</div>
+          <div class="q-option" onclick="selectOption(this,'correct','mc-3')"><span class="q-option-letter">D</span> Finally,</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">Question 4 of 5</div>
+        <div class="q-text">Which sentence correctly uses an imperative verb for a procedure text?</div>
+        <div class="q-options">
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-4')"><span class="q-option-letter">A</span> "You should place the offerings on the boat."</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-4')"><span class="q-option-letter">B</span> "The fishermen are placing the offerings."</div>
+          <div class="q-option" onclick="selectOption(this,'correct','mc-4')"><span class="q-option-letter">C</span> "Place the offerings carefully on the decorated boat."</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-4')"><span class="q-option-letter">D</span> "Offerings are placed on the boat by the fishermen."</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">Question 5 of 5</div>
+        <div class="q-text">What does the word "bountiful" most closely mean in the sentence: "They prayed for a bountiful harvest"?</div>
+        <div class="q-options">
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-5')"><span class="q-option-letter">A</span> Small and limited</div>
+          <div class="q-option" onclick="selectOption(this,'correct','mc-5')"><span class="q-option-letter">B</span> Plentiful and abundant</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-5')"><span class="q-option-letter">C</span> Expensive and rare</div>
+          <div class="q-option" onclick="selectOption(this,'wrong','mc-5')"><span class="q-option-letter">D</span> Dangerous and unpredictable</div>
+        </div>
+      </div>
+      <button class="check-btn" onclick="checkMC()">Check My Score →</button>
+      <div class="score-box" id="mc-score">
+        <div class="score-text">
+          <strong id="mc-score-num">0/5</strong>
+          <span>Your score</span>
+        </div>
+        <div class="score-msg" id="mc-score-msg"></div>
+      </div>
+    </div>
+
+    <!-- GAP FILL -->
+    <div class="exercise-panel" id="panel-fill">
+      <p style="font-size:0.9rem;color:var(--muted);margin-bottom:1rem">Fill in the blanks with the correct word from the word bank below.</p>
+      <div class="word-bank">
+        <span class="word-tag">Finally</span>
+        <span class="word-tag">distribute</span>
+        <span class="word-tag">assemble</span>
+        <span class="word-tag">recites</span>
+        <span class="word-tag">attire</span>
+        <span class="word-tag">heritage</span>
+        <span class="word-tag">First</span>
+        <span class="word-tag">maintain</span>
+      </div>
+      <div class="question-card">
+        <div class="q-num">Exercise B — Gap Fill</div>
+        <div class="q-text" style="line-height:2.2">
+          <strong>(1)</strong> <input class="blank-input" data-answer="First" placeholder="___________"> , gather all participants near the village entrance. <strong>(2)</strong> Next, <input class="blank-input" data-answer="assemble" placeholder="___________"> the music ensemble and ensure they are ready to play. <strong>(3)</strong> Then, help the child put on the traditional <input class="blank-input" data-answer="attire" placeholder="___________"> including the flower crown. <strong>(4)</strong> After that, the <em>pemangku adat</em> <input class="blank-input" data-answer="recites" placeholder="___________"> the opening prayer for the ceremony. The horse handler must <input class="blank-input" data-answer="maintain" placeholder="___________"> control of the horse at all times. <strong>(5)</strong> <input class="blank-input" data-answer="Finally" placeholder="___________"> , <input class="blank-input" data-answer="distribute" placeholder="___________"> food to all guests as a symbol of blessing. These ceremonies are a vital part of Mandar cultural <input class="blank-input" data-answer="heritage" placeholder="___________">.
+        </div>
+      </div>
+      <button class="check-btn" onclick="checkFill()">Check Answers →</button>
+      <div class="score-box" id="fill-score">
+        <div class="score-text">
+          <strong id="fill-score-num">0/8</strong>
+          <span>Correct answers</span>
+        </div>
+        <div class="score-msg" id="fill-score-msg"></div>
+      </div>
+    </div>
+
+    <!-- SPEAKING TASK -->
+    <div class="exercise-panel" id="panel-speak">
+      <div class="speaking-task">
+        <h3>🎙️ Speaking Task: "Cultural Tour Guide"</h3>
+        <p>You are a <strong>student tour guide</strong> presenting West Sulawesi's traditional ceremonies to an international audience. Your task is to explain the steps of ONE ceremony using proper procedure text language (imperative sentences + sequence connectors).</p>
+        <ol class="speaking-steps">
+          <li class="speaking-step"><span class="speaking-step-num">1</span>Choose one ceremony topic below</li>
+          <li class="speaking-step"><span class="speaking-step-num">2</span>Prepare your 5–7 step explanation (2–3 minutes)</li>
+          <li class="speaking-step"><span class="speaking-step-num">3</span>Use at least 5 vocabulary words from this module</li>
+          <li class="speaking-step"><span class="speaking-step-num">4</span>Use imperative verbs and sequence connectors throughout</li>
+          <li class="speaking-step"><span class="speaking-step-num">5</span>Present to the class or record a short video</li>
+        </ol>
+      </div>
+      <div style="margin-top:1.5rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <div class="topic-card">
+          <div class="topic-card-title">Topic A — Mappanretasi (Sea Offering Ceremony)</div>
+          <div class="topic-card-desc">Explain how the Mandar fishing community performs their annual gratitude ceremony at sea.</div>
+        </div>
+        <div class="topic-card" style="background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem">
+          <div class="topic-card-title" style="color:var(--earth-dark)">Topic B — Sayyang Pattu'du (Dancing Horse Ceremony)</div>
+          <div class="topic-card-desc" style="color:var(--muted)">Describe how young people who have completed reading the Qur'an are celebrated in this iconic procession.</div>
+        </div>
+        <div class="topic-card" style="background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem">
+          <div class="topic-card-title" style="color:var(--earth-dark)">Topic C — Tudang Sipulung (Community Deliberation)</div>
+          <div class="topic-card-desc" style="color:var(--muted)">Explain how the Mandar community organizes their traditional deliberation ceremony before important communal events.</div>
+        </div>
+        <div class="topic-card" style="background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem">
+          <div class="topic-card-title" style="color:var(--earth-dark)">Topic D — Massempe' (Harvest Thanksgiving)</div>
+          <div class="topic-card-desc" style="color:var(--muted)">Describe the steps of the traditional harvest thanksgiving ceremony practised in inland communities of West Sulawesi.</div>
+        </div>
+      </div>
+      <div class="info-box" style="margin-top:1.5rem">
+        <div class="info-box-label">📊 Speaking Assessment Rubric</div>
+        <p>You will be assessed on: <strong>Content & Sequence</strong> (are the steps logical?) · <strong>Vocabulary</strong> (do you use key words correctly?) · <strong>Grammar</strong> (do you use imperative sentences?) · <strong>Fluency & Confidence</strong> (is your delivery clear?)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUMMARY -->
+<section id="summary">
+  <div class="container">
+    <div class="section-eyebrow">06 — Summary</div>
+    <h2 class="section-title">What We Have Learned</h2>
+    <p class="section-lead">Here is a quick review of the key learning points from this module. Use this section to revise before your assessment.</p>
+    <div class="summary-grid">
+      <div class="summary-card">
+        <h4>📄 Procedure Text</h4>
+        <ul>
+          <li>Social purpose: to describe how to do something</li>
+          <li>3-part structure: Goal → Materials → Steps</li>
+          <li>Found in recipes, manuals, ceremony guides</li>
+          <li>Uses specific, technical language</li>
+        </ul>
+      </div>
+      <div class="summary-card">
+        <h4>📐 Grammar Points</h4>
+        <ul>
+          <li>Imperative: Verb (base) + Object</li>
+          <li>Positive: "Gather the community."</li>
+          <li>Negative: "Do not rush the ritual."</li>
+          <li>Sequence: First → Next → Finally</li>
+        </ul>
+      </div>
+      <div class="summary-card">
+        <h4>📖 Key Vocabulary</h4>
+        <ul>
+          <li>ceremony, ritual, procession</li>
+          <li>gratitude, bountiful, heritage</li>
+          <li>recite, assemble, maintain</li>
+          <li>offering, attire, distribute</li>
+        </ul>
+      </div>
+      <div class="summary-card">
+        <h4>🏛️ West Sulawesi Cultures</h4>
+        <ul>
+          <li>Mappanretasi — sea offering ceremony</li>
+          <li>Sayyang Pattu'du — dancing horse celebration</li>
+          <li>Tudang Sipulung — community deliberation</li>
+          <li>Mandar tribe — seafaring cultural identity</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section id="references" style="min-height:auto;">
+  <div class="container">
+    <div class="section-eyebrow">References</div>
+    <h2 class="section-title">Daftar Pustaka</h2>
+    <ul class="ref-list">
+      <li class="ref-item">Anderson, M., & Anderson, K. (2003). <em>Text types in English</em> (Vol. 3). Macmillan Education Australia.</li>
+      <li class="ref-item">Derewianka, B., & Jones, P. (2016). <em>Teaching language in context</em> (2nd ed.). Oxford University Press.</li>
+      <li class="ref-item">Kemendikbud. (2022). <em>Kurikulum Merdeka: Capaian pembelajaran mata pelajaran bahasa Inggris SMA/MA.</em> Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi.</li>
+      <li class="ref-item">Mahmud, M. (2019). Culture and language learning in EFL classrooms. <em>Journal of Language Teaching and Research, 10</em>(2), 251–259.</li>
+      <li class="ref-item">Nasruddin, N., & Hasbullah, H. (2020). The cultural values of Mappanretasi ceremony in Mandar community. <em>Jurnal Pendidikan dan Kebudayaan, 5</em>(1), 12–24.</li>
+      <li class="ref-item">Pemerintah Provinsi Sulawesi Barat. (2021). <em>Ragam budaya dan tradisi Sulawesi Barat.</em> Dinas Kebudayaan Provinsi Sulawesi Barat.</li>
+      <li class="ref-item">Richards, J. C., & Rodgers, T. S. (2014). <em>Approaches and methods in language teaching</em> (3rd ed.). Cambridge University Press.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Voices of West Sulawesi</strong> — E-Module Bahasa Inggris · Procedure Text</p>
+  <p style="margin-top:0.5rem">SMA Grade 10–12 · Curriculum & Material Development · Teaching Media</p>
+  <p style="margin-top:0.5rem">Developed for educational purposes. Cultural content referenced from West Sulawesi regional cultural documentation.</p>
+</footer>
+
+<!-- VOCAB TOOLTIP -->
+<div class="vocab-tooltip" id="tooltip" onclick="closeTooltip()">
+  <div class="tooltip-box" onclick="event.stopPropagation()">
+    <button class="tooltip-close" onclick="closeTooltip()">✕</button>
+    <div class="tooltip-word" id="tooltip-word"></div>
+    <div id="tooltip-def" style="font-size:0.9rem;color:var(--muted);margin-top:0.75rem;line-height:1.7"></div>
+  </div>
+</div>
+
+<script>
+function showTooltip(word, def) {
+  document.getElementById('tooltip-word').textContent = word;
+  document.getElementById('tooltip-def').textContent = def;
+  document.getElementById('tooltip').classList.add('open');
+}
+function closeTooltip() {
+  document.getElementById('tooltip').classList.remove('open');
+}
+
+function switchTab(id) {
+  document.querySelectorAll('.ex-tab').forEach((t,i) => {
+    const ids = ['mc','fill','speak'];
+    t.classList.toggle('active', ids[i] === id);
+  });
+  document.querySelectorAll('.exercise-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('panel-' + id).classList.add('active');
+}
+
+const mcAnswers = { 'mc-1': null, 'mc-2': null, 'mc-3': null, 'mc-4': null, 'mc-5': null };
+function selectOption(el, type, qId) {
+  const card = el.closest('.question-card');
+  card.querySelectorAll('.q-option').forEach(o => o.classList.remove('correct','wrong'));
+  el.classList.add(type);
+  mcAnswers[qId] = type;
+}
+function checkMC() {
+  const correct = Object.values(mcAnswers).filter(v => v === 'correct').length;
+  const total = 5;
+  const box = document.getElementById('mc-score');
+  box.classList.add('visible');
+  document.getElementById('mc-score-num').textContent = correct + '/' + total;
+  const msgs = ['Keep studying — review the material again!', 'Good start! Review the sections you missed.', 'Not bad! A little more practice will help.', 'Great job! You understand the material well.', 'Perfect score! Excellent work!'];
+  document.getElementById('mc-score-msg').textContent = msgs[correct];
+}
+
+function checkFill() {
+  const inputs = document.querySelectorAll('#panel-fill .blank-input');
+  let correct = 0;
+  inputs.forEach(inp => {
+    const ans = inp.dataset.answer.toLowerCase().trim();
+    const val = inp.value.toLowerCase().trim();
+    inp.classList.remove('correct','wrong');
+    if (val === ans) { inp.classList.add('correct'); correct++; }
+    else if (val.length > 0) inp.classList.add('wrong');
+  });
+  const total = inputs.length;
+  const box = document.getElementById('fill-score');
+  box.classList.add('visible');
+  document.getElementById('fill-score-num').textContent = correct + '/' + total;
+  const pct = correct/total;
+  const msgs = ['Keep trying! Review the vocabulary section and try again.',
+    'Some correct! Check your spelling carefully.',
+    'Good effort! A few more to get right.',
+    'Almost there! Great understanding of the vocabulary.',
+    'Perfect! You have mastered the key vocabulary.'];
+  const idx = Math.floor(pct * 4);
+  document.getElementById('fill-score-msg').textContent = msgs[Math.min(idx, 4)];
+}
+
+// Nav active highlight
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) current = s.id;
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+});
+</script>
+</body>
+</html>
